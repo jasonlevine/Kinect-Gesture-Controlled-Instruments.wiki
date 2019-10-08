@@ -14,6 +14,11 @@ All together this creates a powerful and fun UI for interacting with a generativ
 
 This project, fully realized would take on two forms: As an interactive installation open to all participants As a performance, where the system is tailored to the performer, and the performer is an expert with the system.
 
-The scale of this project could vary in the number of users/performers, the number of Kinects, and the variety of interactive systems. Some possible configurations include: Multiple people in one Kinect interacting with the same system. Multiple people in multiple Kinects interacting with the same system (networked) Multiple people in multiple Kinects interacting with different systems A single person in multiple Kinects interacting with different systems
+The scale of this project could vary in the number of users/performers, the number of Kinects, and the variety of interactive systems. 
+Some possible configurations include: 
+* Multiple people in one Kinect interacting with the same system. 
+* Multiple people in multiple Kinects interacting with the same system (networked) 
+* Multiple people in multiple Kinects interacting with different systems 
+* A single person in multiple Kinects interacting with different systems
 
 The visuals in the current demo serve only to inform the user of the changes they are making to the interactive system. In the fully realized version, the visuals would take on a more important role, featuring lush abstract visualizations of the audio being generated, and a sci-fi psychedelic representation of the user/performer.
